@@ -1,0 +1,19 @@
+{
+  "name": "parti-odasi",
+  "version": "4.4.0",
+  "private": true,
+  "description": "Çok oyunculu parti oyunu; Açık Artırma ve iki ana oyun kategorisi",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/film-test.js && node test/fill-vessel-test.js && node test/multiplayer-games-test.js && node test/bigger-test.js && node test/tabu-test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.7.5"
+  }
+}
